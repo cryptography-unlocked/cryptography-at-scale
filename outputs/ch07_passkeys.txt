@@ -1,0 +1,6 @@
+Registered a passkey for bank-eu.example
+1. Real site sign-in: OK
+2. Look-alike site: the authenticator refuses
+   no passkey for bank-eu-secure.example
+3. Relayed through a proxy: wrong origin https://bank-eu-secure.example
+4. First use: OK | replay: stale or unknown challenge

@@ -1,0 +1,24 @@
+Standard NS-CRY-001 v1.0, checked on 2026-12-18
+
+bank-eu/partner-link
+  FAIL      RSA-1024           prohibited, no exception
+  EXCEPTION 3DES               EXC-0014 until 2027-06-16
+  PLAN      TLSv1.2            migrate by 2030-12-31
+bank-eu/online-banking
+  PASS      TLSv1.3            approved
+  PASS      X25519MLKEM768     approved
+  PASS      AES-256-GCM        approved
+  PLAN      ECDSA-P256         migrate by 2030-12-31
+retail/web-shop
+  FAIL      TLSv1.0            prohibited, no exception
+  PLAN      RSA-2048           migrate by 2030-12-31
+  PASS      SHA-256            approved
+retail/loyalty
+  FAIL      MD5                EXC-0009 expired 2026-11-18
+logistics-gulf/fleet-tracker
+  PLAN      Ed25519            migrate by 2030-12-31
+  PASS      ChaCha20-Poly1305  approved
+  REVIEW    Blowfish           not in the standard
+
+Summary: EXCEPTION 1, FAIL 3, PASS 5, PLAN 4, REVIEW 1
+Release gate: BLOCKED (3 failing findings)

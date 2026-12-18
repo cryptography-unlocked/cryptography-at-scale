@@ -1,0 +1,12 @@
+1. Release from the official pipeline
+     -> ADMIT
+2. Artefact changed after signing
+     -> digest does not match the provenance
+3. Signed on a developer laptop
+     -> untrusted signer mailto:dev@northstar.example
+4. Provenance from an unknown builder
+     -> built by an untrusted builder
+5. Log entry altered (backdated)
+     -> not in the transparency log
+
+Transparency log: 3 entries, open for anyone to audit

@@ -1,0 +1,11 @@
+Part A: issued online.bank-eu.example         47 days
+Part A: issued shop.retail.example            47 days
+Part A: issued track.logistics-gulf.example   47 days
+  398-day request refused: requested 398 days; policy maximum is 47
+  order for a domain we do not control validated: False
+Part B: over 180 days the agent made 15 renewals;
+  expired certificates under the agent: 0
+  manual process: 93 days with an expired certificate on the shop
+Part C: log has 20 entries (tree head signature valid)
+  ALERT unexpected certificate for pay.bank-eu.example
+        serial cfbf9d6ca08a..., inclusion proof valid: True

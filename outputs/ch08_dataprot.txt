@@ -1,0 +1,12 @@
+Part A: what a stolen database backup shows for R-01
+  name : Sara Al-Busaidi (not encrypted -- a deliberate choice)
+  email: c2388503561793aa7da5544775ec4520 ... (AES-256-GCM)
+  card : 5065414200181111 (token)
+  the CRM service, with KMS rights, reads: sara@example.om
+Part B: token 5065414200181111 -> vault returns 4111111111111111
+  last four kept for receipts and customer service: True
+Part C: FF1 4111111111111111 -> 7925569599818763 -> 4111111111111111
+  same input, same output (deterministic): True
+Part D: R-02's data key destroyed; the email ciphertext in
+  every backup is now unreadable. R-01 still reads: sara@example.om
+  decrypting with a guessed key: InvalidTag

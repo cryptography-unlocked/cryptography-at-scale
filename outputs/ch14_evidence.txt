@@ -1,0 +1,18 @@
+Evidence pack for a PCI DSS v4.0.1 assessment
+
+CBOM  [PCI DSS 12.3.3, 4.2.1.1]
+  36 assets, format check passed, 10 prohibited
+
+Policy report  [PCI DSS 12.3.3]
+  14 checks, 3 FAIL, 1 under exception (EXC-0014)
+
+Certificate export  [PCI DSS 4.2.1]
+  20 certificates, 0 over 200 days, longest 47 days
+
+Manifest (SHA-256)
+  fe44ed6d91039a77...  estate_cbom.json
+  2f7b331295431179...  policy_report.json
+  9c62f6ab68ae3527...  cert_export.json
+
+Assessor check: all files match
+After editing one finding: ['policy_report.json']

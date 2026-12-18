@@ -1,0 +1,21 @@
+Blast radius: every signature made with release-2024
+  03 Apr  bank-eu         release pipeline  known good
+  12 Apr  retail          release pipeline  known good
+  24 Apr  logistics-gulf  release pipeline  known good
+  29 Apr  retail          release pipeline  known good
+  01 May  logistics-gulf  unknown           SUSPECT
+
+Deployment gate after the response
+  release             old signature           new signature
+  trojan              REJECT: key revoked     -
+  core-banking-7.1    ADMIT                   ADMIT
+  web-shop-12.4       ADMIT                   ADMIT
+  fleet-agent-4.2     ADMIT                   ADMIT
+  web-shop-12.5       ADMIT                   ADMIT
+
+Incident timeline
+  09:00  Key theft reported by the build team
+  09:25  Revoked release-2024 for signatures after 30 Apr
+  10:00  Blast radius: 5 signatures, 1 suspect, from the log
+  12:00  New key release-2027a; 4 known-good releases re-signed
+  13:00  Gate verified; regulator and customer notices drafted

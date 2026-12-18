@@ -1,0 +1,11 @@
+bank-eu/statements  (eu-central-1)
+  PASS     no findings
+retail/analytics  (eu-west-1)
+  CRITICAL anyone may decrypt
+  HIGH     data-team has kms:* (admin and use combined)
+  MEDIUM   automatic rotation is off
+logistics-gulf/manifests  (eu-west-1)
+  HIGH     account 444455556666 may decrypt with no conditions
+  HIGH     region eu-west-1 breaks the Gulf data-residency rule
+
+5 findings; a CI gate would block any CRITICAL or HIGH

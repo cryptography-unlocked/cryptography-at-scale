@@ -1,0 +1,8 @@
+Part A: stored 2 records; wrapped data key is 62 bytes
+  statements service reads C-1001: Amal Al-Harthy, IBAN ...
+Part B: refused -- svc-analytics may not decrypt
+Part C: KEK rotated to version 2; old record still decrypts: True
+  data keys re-wrapped under version 2 (bulk data untouched)
+Part D: audit log has 9 records; first tampered record: None
+  denied requests: [('svc-analytics', 'decrypt')]
+  after editing one record, first tampered record: 4

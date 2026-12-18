@@ -1,0 +1,31 @@
+CBOM written: 36 cryptographic assets, format check: passed
+
+Findings by business unit and priority (1 = act now)
+unit                P1    P2    P3    P4
+bank-eu              5     3     1     6
+logistics-gulf       1     7     1     5
+retail               4     0     3     0
+
+Priority 1 and 2 findings
+  P1 RSA-1024     bank-eu/payments-gateway/legacy_link.py:5
+  P1 RSA-1024     bank-eu/payments-gateway/legacy_link.py:6
+  P1 3DES         bank-eu/payments-gateway/legacy_link.py:7
+  P1 SHA-1        bank-eu/payments-gateway/tokens.py:3
+  P1 ssh-rsa      logistics-gulf/customs-portal/sshd_config:2
+  P1 MD5          retail/loyalty/passwords.py:3
+  P1 TLSv1.0      retail/web-shop/haproxy.cfg:1
+  P1 3DES         retail/web-shop/haproxy.cfg:2
+  P1 RSA-1024     partner.bank-eu.example:443
+  P1 TLSv1.0      shop.retail.example:443
+  P2 ECDSA-P256   bank-eu/online-banking/session.py:4
+  P2 RS256        logistics-gulf/customs-portal/api.py:3
+  P2 Ed25519      logistics-gulf/customs-portal/sshd_config:2
+  P2 Ed25519      logistics-gulf/fleet-tracker/telemetry.py:1
+  P2 X25519       logistics-gulf/fleet-tracker/telemetry.py:1
+  P2 Ed25519      logistics-gulf/fleet-tracker/telemetry.py:3
+  P2 ECDSA-P256   online.bank-eu.example:443
+  P2 ECDH-P256    partner.bank-eu.example:443
+  P2 X25519       track.logistics-gulf.example:443
+  P2 ECDSA-P256   track.logistics-gulf.example:443
+
+Certificates valid for more than 200 days: 2

@@ -1,0 +1,20 @@
+# Cryptography programme: board report
+Northstar Group, December 2026
+
+## Headline
+- 36 cryptographic assets found across 3 business units.
+- 10 uses of broken algorithms to remove now.
+- 10 quantum-vulnerable uses guard long-lived data.
+- 20 certificates issued by the private CA, longest 47 days.
+
+## By business unit
+| Unit | Assets | Broken (P1) | Quantum, long-lived (P2) |
+|---|---|---|---|
+| bank-eu | 15 | 5 | 3 |
+| logistics-gulf | 14 | 1 | 7 |
+| retail | 7 | 4 | 0 |
+
+## Decisions requested
+1. Fund removal of the 10 broken uses next quarter.
+2. Approve hybrid post-quantum TLS on customer-facing services.
+3. Confirm 2030-12-31 as the quantum-vulnerable deadline.

@@ -1,0 +1,7 @@
+Legacy policy: {'kem': 'rsa-oaep-2048', 'aead': 'aes-256-cbc-hmac'}
+Part A: new policy: {'kem': 'x25519-mlkem768', 'aead': 'aes-256-gcm'}
+  new message decrypts: invoice 3
+Part B: old messages decrypt: ['invoice 0', 'invoice 1', 'invoice 2']
+Part C: edited algorithm header rejected (InvalidTag)
+Part D: legacy message refused: rsa-oaep-2048 is no longer allowed
+  so: re-encrypt old data first, then delete the legacy code

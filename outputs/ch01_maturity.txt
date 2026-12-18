@@ -1,0 +1,16 @@
+Cryptographic maturity, Northstar Group (1 = ad hoc, 5 = optimised)
+------------------------------------------------------------------
+Inventory          ###   3  next: CBOM across code, network and cloud
+Policy             ##    2  next: exception register with expiry dates
+Keys               ###   3  next: rotation automated with cryptoperiods
+PKI                ###   3  next: renewal fully automated (47-day ready)
+Agility            ##    2  next: central crypto library or service
+PQC                ###   3  next: funded migration programme
+Incident response  ##    2  next: runbook rehearsed in the last year
+Assurance          ##    2  next: evidence generated automatically
+------------------------------------------------------------------
+Average level 2.5; weakest domain: Policy (level 2)
+
+Two risks in board language (annualised expected loss)
+  Certificate expiry stops checkout   60% x $ 1,080,000 = $  648,000
+  Stolen signing key ships malware     5% x $25,000,000 = $1,250,000
